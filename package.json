@@ -1,0 +1,11 @@
+{
+  "name": "js-console-rpg-game",
+  "version": "1.0.0",
+  "description": "Консольна міні-гра на JavaScript (Node.js)",
+  "main": "game.js",
+  "scripts": {
+    "start": "node game.js"
+  },
+  "author": "Максим Голобокий (група Е-21)",
+  "license": "ISC"
+}
